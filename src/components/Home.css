@@ -1,0 +1,30 @@
+.home-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 90vh; /* Use 90vh to account for navbar */
+  }
+  
+  .home-container h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .home-container .subtitle {
+    font-size: 1.5rem;
+    color: #ccc;
+    margin-bottom: 2rem;
+    max-width: 600px;
+  }
+  
+  /* Responsive font sizes */
+  @media (max-width: 768px) {
+    .home-container h1 {
+      font-size: 2.5rem;
+    }
+    .home-container .subtitle {
+      font-size: 1.2rem;
+    }
+  }
