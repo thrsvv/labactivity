@@ -14,6 +14,9 @@ function About() {
         <p>
           This portfolio showcases my skills, projects, and personal
           information. 
+
+          Contact Number: 0923452123421
+          Address: Brgy. Banaybanay, Cabuyao City, Laguna
         </p>
       </div>
     </div>

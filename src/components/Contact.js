@@ -9,7 +9,7 @@ function Contact() {
         I'm always open to discussing new projects or opportunities. Feel free to
         reach out!
       </p>
-      <a href="mailto:your.email@example.com" className="btn">
+      <a href="theresamarilao1177@gmail.com" className="btn">
         Email Me
       </a>
       <div className="social-links">
