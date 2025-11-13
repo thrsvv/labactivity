@@ -6,20 +6,10 @@ const projects = [
   {
     title: 'Project 1: Task Management App',
     description: 'A React-based task manager to organize daily tasks.',
-    link: '#', // Link to live demo
-    repo: '#', // Link to GitHub repo
   },
   {
     title: 'Project 2: E-commerce UI',
     description: 'The front-end UI for a tech gadget e-commerce store.',
-    link: '#',
-    repo: '#',
-  },
-  {
-    title: 'Project 3: Personal Blog',
-    description: 'A blog built with a framework and React.',
-    link: '#',
-    repo: '#',
   },
 ];
 

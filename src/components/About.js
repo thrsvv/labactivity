@@ -7,17 +7,14 @@ function About() {
       <h2>About Me</h2>
       <div className="about-content">
         <p>
-          Hello! I'm a third-year college student 
+          Hello! I'm a third-year college student.
           My goal for this website is to apply my React knowledge to build a functional, responsive, and visually appealing web application
           for my professional online presence.
         </p>
-        <p>
-          This portfolio showcases my skills, projects, and personal
-          information. 
+        <p> This portfolio showcases my skills, projects, and personal information.  </p>
 
-          Contact Number: 0923452123421
-          Address: Brgy. Banaybanay, Cabuyao City, Laguna
-        </p>
+          <p>Contact Number: 0923452123421</p>
+          <p>Address: Brgy. Banaybanay, Cabuyao City, Laguna</p>
       </div>
     </div>
   );

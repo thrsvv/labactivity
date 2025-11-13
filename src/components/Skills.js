@@ -6,7 +6,7 @@ const mySkills = [
   'React',
   'Java',
   'HTML',
-  'Responsive Design',
+  'Design',
   'CSS',
 ];
 

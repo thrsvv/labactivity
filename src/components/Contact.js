@@ -9,18 +9,18 @@ function Contact() {
         I'm always open to discussing new projects or opportunities. Feel free to
         reach out!
       </p>
-      <a href="theresamarilao1177@gmail.com" className="btn">
+      <a href="mailto:your.email@example.com" className="btn">
         Email Me
       </a>
       <div className="social-links">
-        {/* Replace '#' with your actual links */}
-        <a href="#" target="_blank" rel="noopener noreferrer">
-          GitHub
-        </a>
-        <a href="#" target="_blank" rel="noopener noreferrer">
-          LinkedIn
-        </a>
-      </div>
+  {/* Add your real GitHub and LinkedIn links here */}
+  <a href="https://github.com/thrsvv" target="_blank" rel="noopener noreferrer">
+    GitHub
+  </a>
+  <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
+    LinkedIn
+  </a>
+</div>
     </div>
   );
 }
